@@ -1,9 +1,7 @@
-import { Router,Request,Response,NextFunction } from "express";
-
+import { Router } from "express";
+import { fetchGithub } from "./fetchGithub";
 const router=Router();
 
-router.post('/fetch_github',(req:Request,res:Response,next:NextFunction)=>{
-    try{
-        
-    }
-});
+router.post('/fetch_github',fetchGithub);
+
+export default router;
